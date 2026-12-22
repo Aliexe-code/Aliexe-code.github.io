@@ -83,7 +83,7 @@ function createOssCardHtml(item) {
   return ''+
   '<article class="oss-card">'+
     '<h3><a href="'+escapeHtml(item.prUrl)+'" target="_blank" rel="noopener">'+escapeHtml(item.repo)+' — '+escapeHtml(item.title)+'</a></h3>'+
-    '<div class="meta"><span class="'+stateClass+'">'+stateLabel+'</span><span>'+escapeHtml(item.date)+'</span>'+(item.version?' <span>• '+escapeHtml(item.version)+'</span>':'')+'</div>'+
+    '<div class="meta"><span class="'+stateClass+'">'+stateLabel+'</span>'+(item.version?' <span>• '+escapeHtml(item.version)+'</span>':'')+'</div>'+
     '<p>'+escapeHtml(item.summary)+'</p>'+
     (item.highlights?'<p style="color:var(--text-muted);font-size:0.82rem">• '+escapeHtml(item.highlights[0])+'</p>':'')+
     '<div class="oss-badges">'+badges+'</div>'+
