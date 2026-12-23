@@ -167,6 +167,11 @@
     </section>
   </main>
 
+  <footer class="site-footer">
+    Built with <a href="https://zine-ssg.io" target="_blank" rel="noopener">Zine</a> •
+    <a href="https://github.com/Aliexe-code/Aliexe-code.github.io" target="_blank" rel="noopener">Source</a>
+  </footer>
+
   <script src="$site.asset('app.js').link()"></script>
 </body>
 </html>

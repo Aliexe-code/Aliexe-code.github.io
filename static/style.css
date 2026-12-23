@@ -238,3 +238,6 @@ img { max-width: 100%; display: block; }
   .profile-card { max-width: 320px; }
   .hide-mobile { display: none; }
 }
+
+.site-footer { padding: 24px 20px; text-align: center; font-size: 0.85rem; color: var(--text-muted); }
+.site-footer a { color: inherit; text-decoration: underline; }
