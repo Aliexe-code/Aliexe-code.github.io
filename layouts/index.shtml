@@ -87,6 +87,23 @@
   </header>
 
   <main>
+    <!-- OSS -->
+    <section id="oss" class="section">
+      <div class="section-head">
+        <h2>Experience &amp; Open Source</h2>
+      </div>
+      <div id="ossGrid" class="oss-grid" :loop="$page.asset('oss.ziggy').ziggy()">
+        <article class="oss-card">
+          <h3><a href="$loop.it.get('url')" target="_blank" rel="noopener"><ctx :text="$loop.it.get('repo')"></ctx> — <ctx :text="$loop.it.get('title')"></ctx></a></h3>
+          <div class="meta"><span class="$loop.it.get('state').eql('merged').then('badge-merged','badge-open')" :text="$loop.it.get('state').eql('merged').then('✓ merged','◷ open')"></span><ctx :if="$loop.it.get?('version')"> <span>• <ctx :text="$if"></ctx></span></ctx></div>
+          <p :text="$loop.it.get('summary')"></p>
+          <p style="color:var(--text-muted);font-size:0.82rem">• <ctx :text="$loop.it.get('highlight')"></ctx></p>
+          <div class="oss-badges" :loop="$loop.it.get('badges')"><span class="tag" :text="$loop.it"></span></div>
+          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="$loop.it.get('url')" target="_blank" rel="noopener">View PR ↗</a></div>
+        </article>
+      </div>
+    </section>
+
     <!-- SKILLS -->
     <section id="skills" class="section">
       <div class="section-head">
@@ -111,23 +128,6 @@
         </div>
       </div>
 
-    </section>
-
-    <!-- OSS -->
-    <section id="oss" class="section">
-      <div class="section-head">
-        <h2>Experience &amp; Open Source</h2>
-      </div>
-      <div id="ossGrid" class="oss-grid" :loop="$page.asset('oss.ziggy').ziggy()">
-        <article class="oss-card">
-          <h3><a href="$loop.it.get('url')" target="_blank" rel="noopener"><ctx :text="$loop.it.get('repo')"></ctx> — <ctx :text="$loop.it.get('title')"></ctx></a></h3>
-          <div class="meta"><span class="$loop.it.get('state').eql('merged').then('badge-merged','badge-open')" :text="$loop.it.get('state').eql('merged').then('✓ merged','◷ open')"></span><ctx :if="$loop.it.get?('version')"> <span>• <ctx :text="$if"></ctx></span></ctx></div>
-          <p :text="$loop.it.get('summary')"></p>
-          <p style="color:var(--text-muted);font-size:0.82rem">• <ctx :text="$loop.it.get('highlight')"></ctx></p>
-          <div class="oss-badges" :loop="$loop.it.get('badges')"><span class="tag" :text="$loop.it"></span></div>
-          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="$loop.it.get('url')" target="_blank" rel="noopener">View PR ↗</a></div>
-        </article>
-      </div>
     </section>
 
     <!-- EDUCATION -->
