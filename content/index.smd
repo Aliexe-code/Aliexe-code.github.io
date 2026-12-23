@@ -1,0 +1,11 @@
+---
+.title = "Ali Mohamed",
+.description = "Systems Software Engineer specializing in full stack and distributed systems, cloud-native Go, NATS, gRPC and Kubernetes. Shipped to Docker & Kubernetes SIG.",
+.authors = ["Ali Mohamed"],
+.date = .date("2026-12-23T00:00:00"),
+.layout = "index.shtml",
+.custom = .{
+    .role = "Systems Software Engineer",
+    .focus = "Full Stack & Distributed Systems",
+},
+---
