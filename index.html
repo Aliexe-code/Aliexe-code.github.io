@@ -4,24 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark light" />
-  <title>Ali Mohamed — Software Engineer | Full Stack & Distributed Systems</title>
-  <meta name="description" content="Ali Mohamed — Software Engineer specializing in full stack and distributed systems, cloud-native Go, NATS, gRPC and Kubernetes. Shipped to Docker & Kubernetes SIG." />
+  <title>Ali Mohamed — Systems Software Engineer | Full Stack & Distributed Systems</title>
+  <meta name="description" content="Ali Mohamed — Systems Software Engineer specializing in full stack and distributed systems, cloud-native Go, NATS, gRPC and Kubernetes. Shipped to Docker & Kubernetes SIG." />
   <meta name="author" content="Ali Mohamed" />
-  <meta name="keywords" content="Ali Mohamed, Backend Engineer, Go, Distributed Systems, Cloud Native, NATS, gRPC, Kubernetes, Docker, Portfolio" />
+  <meta name="keywords" content="Ali Mohamed, Systems Software Engineer, Go, Distributed Systems, Cloud Native, NATS, gRPC, Kubernetes, Docker, Portfolio" />
 
   <!-- Open Graph — single personal photo for all chats -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://Aliexe-code.github.io/" />
-  <meta property="og:title" content="Ali Mohamed — Backend Engineer | Distributed Systems & Cloud-Native Go" />
-  <meta property="og:description" content="Backend engineer specializing in distributed systems, high-performance Go services & cloud infrastructure. Docker & K8s SIG contributor." />
+  <meta property="og:title" content="Ali Mohamed — Systems Software Engineer | Full Stack & Distributed Systems" />
+  <meta property="og:description" content="Systems software engineer specializing in full stack and distributed systems, high-performance Go services & cloud infrastructure. Docker & K8s SIG contributor." />
   <meta property="og:image" content="https://Aliexe-code.github.io/assets/ali1.jpg" />
   <meta property="og:image:width" content="460" />
   <meta property="og:image:height" content="460" />
-  <meta property="og:image:alt" content="Ali Mohamed — Backend Engineer" />
+  <meta property="og:image:alt" content="Ali Mohamed — Systems Software Engineer" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Ali Mohamed — Backend Engineer" />
+  <meta name="twitter:title" content="Ali Mohamed — Systems Software Engineer" />
   <meta name="twitter:description" content="Distributed Systems • Go • Cloud-Native • Docker & Kubernetes SIG contributor" />
   <meta name="twitter:image" content="https://Aliexe-code.github.io/assets/ali1.jpg" />
 
@@ -58,7 +58,7 @@
         <h1 class="hero-title">
           Ali <span class="accent">Mohamed</span>
         </h1>
-        <p class="hero-role">Software Engineer — Full Stack &amp; Distributed Systems</p>
+        <p class="hero-role">Systems Software Engineer — Full Stack &amp; Distributed Systems</p>
         <p class="hero-summary">
           Shipped production contributions to <strong>Docker (docker-agent)</strong> and <strong>Kubernetes SIG</strong>.
           Focus on high concurrent systems and reliable distributed architectures.
@@ -79,7 +79,7 @@
       </div>
       <div class="hero-visual">
         <div class="profile-card">
-          <img src="assets/profile.webp" alt="Ali Mohamed — Backend Engineer" width="460" height="460" loading="eager" />
+          <img src="assets/profile.webp" alt="Ali Mohamed — Systems Software Engineer" width="460" height="460" loading="eager" />
           <div class="profile-glow"></div>
         </div>
       </div>
@@ -118,7 +118,72 @@
       <div class="section-head">
         <h2>Experience &amp; Open Source</h2>
       </div>
-      <div id="ossGrid" class="oss-grid"></div>
+      <div id="ossGrid" class="oss-grid">
+        <article class="oss-card">
+          <h3><a href="https://github.com/johannesboyne/gofakes3/pull/114" target="_blank" rel="noopener">johannesboyne/gofakes3 — Fix ListBucket pagination (s3bolt)</a></h3>
+          <div class="meta"><span class="badge-merged">✓ merged</span> <span>• v1.2.0</span></div>
+          <p>Aligned s3bolt ListBucket with s3mem: honor page.Marker + MaxKeys, cursor via c.Seek(), correct IsTruncated/NextMarker.</p>
+          <p style="color:var(--text-muted);font-size:0.82rem">• Used marker-based cursor seeks; matched s3mem semantics; shipped in v1.2.0 used downstream in production.</p>
+          <div class="oss-badges"><span class="tag">Go</span><span class="tag">BoltDB</span><span class="tag">S3</span></div>
+          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="https://github.com/johannesboyne/gofakes3/pull/114" target="_blank" rel="noopener">View PR ↗</a></div>
+        </article>
+        <article class="oss-card">
+          <h3><a href="https://github.com/docker/docker-agent/pull/1807" target="_blank" rel="noopener">docker/docker-agent — Fix alloy-model provider display (bug #1776)</a></h3>
+          <div class="meta"><span class="badge-merged">✓ merged</span></div>
+          <p>formattedModel derived from modelID not actual providerID — fixed by forwarding real providerID to handleStream for correct AgentInfo events.</p>
+          <p style="color:var(--text-muted);font-size:0.82rem">• Refactored stream handling; correct sidebar provider/model format; user-reported bug fix.</p>
+          <div class="oss-badges"><span class="tag">Go</span><span class="tag">AI Agents</span></div>
+          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="https://github.com/docker/docker-agent/pull/1807" target="_blank" rel="noopener">View PR ↗</a></div>
+        </article>
+        <article class="oss-card">
+          <h3><a href="https://github.com/kubernetes-sigs/agent-sandbox/pull/332" target="_blank" rel="noopener">kubernetes-sigs/agent-sandbox — Add GitHub Actions workflow linters</a></h3>
+          <div class="meta"><span class="badge-merged">✓ merged</span></div>
+          <p>Added actionlint validation pre-merge with dev/tools/lint-workflows script, CI presubmit and make lint-workflows.</p>
+          <p style="color:var(--text-muted);font-size:0.82rem">• Reproducible locally; surfaces YAML errors before merge; CI presubmit integration.</p>
+          <div class="oss-badges"><span class="tag">Go</span><span class="tag">CI/CD</span><span class="tag">actionlint</span></div>
+          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="https://github.com/kubernetes-sigs/agent-sandbox/pull/332" target="_blank" rel="noopener">View PR ↗</a></div>
+        </article>
+        <article class="oss-card">
+          <h3><a href="https://github.com/slatedb/slatedb/pull/1308" target="_blank" rel="noopener">slatedb/slatedb — Add DbReaderBuilder (builder-style creation)</a></h3>
+          <div class="meta"><span class="badge-merged">✓ merged</span></div>
+          <p>Introduced builder pattern for DbReader creation for ergonomic, composable initialization.</p>
+          <p style="color:var(--text-muted);font-size:0.82rem">• Builder-style API; idiomatic Rust; merged to cloud-native storage engine.</p>
+          <div class="oss-badges"><span class="tag">Rust</span><span class="tag">SlateDB</span><span class="tag">Storage</span></div>
+          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="https://github.com/slatedb/slatedb/pull/1308" target="_blank" rel="noopener">View PR ↗</a></div>
+        </article>
+        <article class="oss-card">
+          <h3><a href="https://github.com/ryandielhenn/zephyrcache/pull/4" target="_blank" rel="noopener">ryandielhenn/zephyrcache — Optimize hash ring rebuild on membership changes</a></h3>
+          <div class="meta"><span class="badge-merged">✓ merged</span></div>
+          <p>Reduced churn on hash ring rebuild during membership changes for lower tail latency.</p>
+          <p style="color:var(--text-muted);font-size:0.82rem">• Cache consistency optimization; distributed systems focus.</p>
+          <div class="oss-badges"><span class="tag">Go</span><span class="tag">Distributed Cache</span></div>
+          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="https://github.com/ryandielhenn/zephyrcache/pull/4" target="_blank" rel="noopener">View PR ↗</a></div>
+        </article>
+        <article class="oss-card">
+          <h3><a href="https://github.com/awhvish/SisyphusDB/pull/27" target="_blank" rel="noopener">awhvish/SisyphusDB — Add --log-requests flag for HTTP logging</a></h3>
+          <div class="meta"><span class="badge-merged">✓ merged</span></div>
+          <p>Made HTTP request logging configurable via flag instead of always-on, reducing log volume in production.</p>
+          <p style="color:var(--text-muted);font-size:0.82rem">• LSM-Tree KV store; opt-in observability.</p>
+          <div class="oss-badges"><span class="tag">Go</span><span class="tag">LSM-Tree</span><span class="tag">Bloom Filters</span></div>
+          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="https://github.com/awhvish/SisyphusDB/pull/27" target="_blank" rel="noopener">View PR ↗</a></div>
+        </article>
+        <article class="oss-card">
+          <h3><a href="https://github.com/charmbracelet/bubbles/pull/922" target="_blank" rel="noopener">charmbracelet/bubbles — Fix timer: prevent duplicate tickers on Start()</a></h3>
+          <div class="meta"><span class="badge-merged">✓ merged</span></div>
+          <p>Prevent Start() spawning multiple tickers causing accelerated countdown — data race fix.</p>
+          <p style="color:var(--text-muted);font-size:0.82rem">• Merged; concurrency fix.</p>
+          <div class="oss-badges"><span class="tag">Go</span><span class="tag">TUI</span><span class="tag">Bubble Tea</span></div>
+          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="https://github.com/charmbracelet/bubbles/pull/922" target="_blank" rel="noopener">View PR ↗</a></div>
+        </article>
+        <article class="oss-card">
+          <h3><a href="https://github.com/volcano-sh/volcano/pull/5050" target="_blank" rel="noopener">volcano-sh/volcano — Fix queue allocated metric for jobless queues</a></h3>
+          <div class="meta"><span class="badge-merged">✓ merged</span></div>
+          <p>Correct allocated metric consistency when queues have no jobs (capacity scheduling).</p>
+          <p style="color:var(--text-muted);font-size:0.82rem">• Merged; CNCF batch system.</p>
+          <div class="oss-badges"><span class="tag">Go</span><span class="tag">CNCF</span><span class="tag">Batch Scheduling</span></div>
+          <div style="margin-top:6px;display:flex;gap:8px"><a class="btn btn-ghost" style="padding:6px 12px;font-size:0.8rem" href="https://github.com/volcano-sh/volcano/pull/5050" target="_blank" rel="noopener">View PR ↗</a></div>
+        </article>
+      </div>
     </section>
 
     <!-- EDUCATION -->
@@ -158,18 +223,6 @@
     </section>
   </main>
 
-
-
-  <!-- MODAL -->
-  <div id="projectModal" class="modal" aria-hidden="true">
-    <div class="modal-backdrop" id="modalBackdrop"></div>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
-      <div id="modalContent"></div>
-    </div>
-  </div>
-
-  <script src="data/projects.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
